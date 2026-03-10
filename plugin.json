@@ -1,0 +1,24 @@
+{
+    "name": "ScheduledReportShare",
+    "description": "Adds export, import, and duplication tools for Scheduled Reports — copy reports across sites or Matomo instances.",
+    "version": "0.1.0",
+    "require": {
+        "matomo": ">=5.0.0-b1,<6.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Ronan Chardonneau",
+            "email": "contact@ronan-chardonneau.fr",
+            "homepage": "https://ronan-chardonneau.fr"
+        }
+    ],
+    "homepage": "https://ronan-chardonneau.fr",
+    "license": "GPL v3+",
+    "keywords": [
+        "scheduled reports",
+        "duplicate",
+        "export",
+        "import",
+        "copy"
+    ]
+}

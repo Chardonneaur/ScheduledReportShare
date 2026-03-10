@@ -1,0 +1,193 @@
+.scheduled-report-share-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  width: 16px;
+  height: 16px;
+  margin: 0 auto;
+  // FIX Bug 3: Matomo's global <a> styles add text-decoration; suppress it
+  // so the icon inside the anchor button is not underlined.
+  text-decoration: none !important;
+}
+
+.scheduled-report-share-toolbar {
+  display: inline-block;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+.scheduled-report-share-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.scheduled-report-share-cell,
+.scheduled-report-share-header {
+  text-align: center;
+  width: 44px;
+  min-width: 44px;
+  padding: 2px 4px;
+  vertical-align: middle;
+}
+
+.scheduled-report-share-cell .table-action {
+  padding: 0;
+  line-height: 1;
+}
+
+.scheduled-report-share-panel {
+  margin-top: 16px;
+  padding: 16px;
+  border-top: 1px solid #dcdcdc;
+  background: #fff;
+}
+
+.scheduled-report-share-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.scheduled-report-share-field-logins {
+  grid-column: 1 / -1;
+}
+
+.scheduled-report-share-field {
+  margin-bottom: 12px;
+}
+
+.scheduled-report-share-field label {
+  display: block;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.scheduled-report-share-field input,
+.scheduled-report-share-field select,
+.scheduled-report-share-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cfd6df;
+  padding: 8px 10px;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.scheduled-report-share-picker {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.scheduled-report-share-picker select {
+  flex: 1 1 auto;
+}
+
+.scheduled-report-share-selected-sites,
+.scheduled-report-share-selected-users {
+  margin-top: 8px;
+  min-height: 28px;
+}
+
+.scheduled-report-share-chip {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 4px 8px;
+  border: 1px solid #cfd6df;
+  border-radius: 12px;
+  background: #f5f7fa;
+  font-size: 12px;
+}
+
+.scheduled-report-share-empty {
+  color: #667085;
+  font-size: 12px;
+}
+
+.scheduled-report-share-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 10020;
+}
+
+.scheduled-report-share-dialog-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.scheduled-report-share-dialog-content {
+  position: relative;
+  max-width: 520px;
+  margin: 80px auto 0;
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0 12px 32px rgba(16, 24, 40, 0.18);
+}
+
+.scheduled-report-share-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.scheduled-report-share-dialog-header h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.scheduled-report-share-dialog-report {
+  margin: 0 0 16px 0;
+  color: #475467;
+}
+
+.scheduled-report-share-json {
+  font-family: monospace;
+  resize: vertical;
+  min-height: 220px;
+}
+
+.scheduled-report-share-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.scheduled-report-share-selected {
+  font-weight: 600;
+}
+
+.scheduled-report-share-status {
+  color: #1b6f3a;
+}
+
+.scheduled-report-share-status.is-error {
+  color: #b42318;
+}
+
+.scheduled-report-share-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .scheduled-report-share-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scheduled-report-share-meta {
+    flex-direction: column;
+  }
+}
+
+.scheduled-report-share-toggle .icon-upload::before {
+  margin-right: 4px;
+}

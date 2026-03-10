@@ -1,0 +1,17 @@
+{
+    "ScheduledReportShare": {
+        "Export": "Export",
+        "Import": "Import",
+        "Duplicate": "Duplicate",
+        "ImportPrompt": "Paste an exported scheduled report JSON configuration.",
+        "TargetSitesPrompt": "Target site IDs (comma separated).",
+        "TargetLoginsPrompt": "Target user logins (comma separated, optional, superuser only).",
+        "ExportSuccess": "Scheduled report configuration exported.",
+        "ImportSuccess": "Scheduled report imported. Created reports:",
+        "DuplicateSuccess": "Scheduled report duplicated. Created reports:",
+        "InvalidJson": "The provided JSON configuration is invalid.",
+        "OnlySuperUserCanTargetOtherUsers": "Only a super user can duplicate reports to other users.",
+        "NoSitesProvided": "Provide at least one target site ID.",
+        "DownloadFileNamePrefix": "scheduled-report"
+    }
+}
